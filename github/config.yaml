@@ -6,3 +6,5 @@ pullRequests:
     - merged
   includeDrafts: false
   maxPullRequestsPerRepository: 200
+issues:
+  maxIssuesPerRepository: 200
