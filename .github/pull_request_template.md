@@ -17,7 +17,7 @@ https://linear.app/n8n/issue/
 
 ## Review / Merge checklist
 
-- [ ] PR title and summary are descriptive. ([conventions](../blob/master/.github/pull_request_title_conventions.md)) <!--
+- [ ] PR title and summary are descriptive. ([conventions](pull_request_title_conventions.md)) <!--
    **Remember, the title automatically goes into the changelog.
    Use `(no-changelog)` otherwise.**
 -->
